@@ -6154,7 +6154,7 @@
                   "volume" : 1.0
                },
                "hurt.in.water" : {
-                  "sound" : "mob.cod.hurt",
+                  "sound" : "mob.salmon.hurt",
                   "volume" : 1.0
                },
                "step" : {

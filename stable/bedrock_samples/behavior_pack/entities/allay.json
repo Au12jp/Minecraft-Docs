@@ -1,5 +1,5 @@
 {
-  "format_version": "1.27.0",
+  "format_version": "1.26.0",
   "minecraft:entity": {
     "description": {
       "identifier": "minecraft:allay",
@@ -35,8 +35,7 @@
         "ignore_vibration": false,
         "speed_multiplier": 8,
         "start_distance": 16,
-        "stop_distance": 4,
-        "post_teleport_distance": 5 // Stop distance + 1, legacy default
+        "stop_distance": 4
       },
       "minecraft:behavior.go_and_give_items_to_noteblock": {
         "on_item_throw": [
@@ -69,10 +68,10 @@
         "speed_multiplier": 2.0
       },
       "minecraft:behavior.random_hover": {
-        "hover_height": {
-          "min": 1,
-          "max": 4
-        },
+        "hover_height": [
+          1,
+          4
+        ],
         "y_dist": 8,
         "interval": 1,
         "xz_dist": 8,
@@ -153,7 +152,7 @@
               "filters": {
                 "all_of": [
                   {
-                    "domain": "interaction_hand",
+                    "domain": "hand",
                     "operator": "not",
                     "test": "has_equipment",
                     "subject": "other",
@@ -170,7 +169,7 @@
                         "operator": "not",
                         "test": "all_slots_empty",
                         "subject": "other",
-                        "value": "interaction_hand"
+                        "value": "hand"
                       },
                       {
                         "operator": "not",
@@ -211,8 +210,10 @@
       "minecraft:physics": {
         "has_gravity": false
       },
-      "minecraft:pushable_by_entity": {},
-      "minecraft:pushable_by_block": {},
+      "minecraft:pushable": {
+        "is_pushable": true,
+        "is_pushable_by_piston": true
+      },
       "minecraft:type_family": {
         "family": [
           "allay",
@@ -238,10 +239,7 @@
       "pickup_item_delay": {
         "minecraft:timer": {
           "looping": false,
-          "time": {
-            "min": 3,
-            "max": 3
-          },
+          "time": 3,
           "time_down_event": {
             "event": "pickup_item_delay_complete"
           }

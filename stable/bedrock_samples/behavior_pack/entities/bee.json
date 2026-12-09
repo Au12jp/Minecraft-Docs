@@ -1,5 +1,5 @@
 {
-  "format_version": "1.27.0",
+  "format_version": "1.26.10",
   "minecraft:entity": {
     "description": {
       "identifier": "minecraft:bee",
@@ -151,10 +151,7 @@
         },
         "minecraft:timer": {
           "looping": false,
-          "time": {
-            "min": 20,
-            "max": 50
-          },
+          "time": [20, 50],
           "randomInterval": true,
           "time_down_event": {
             "event": "stop_panicking_after_fire",
@@ -173,10 +170,7 @@
         },
         "minecraft:timer": {
           "looping": false,
-          "time": {
-            "min": 10,
-            "max": 60
-          },
+          "time": [10, 60],
           "randomInterval": true,
           "time_down_event": {
             "event": "perish_event",
@@ -213,10 +207,7 @@
         },
         "minecraft:timer": {
           "looping": true,
-          "time": {
-            "min": 5,
-            "max": 5
-          },
+          "time": 5,
           "time_down_event": {
             "event": "calmed_down",
             "target": "self"
@@ -280,10 +271,7 @@
         },
         "minecraft:timer": {
           "looping": true,
-          "time": {
-            "min": 180,
-            "max": 180
-          },
+          "time": 180,
           "time_down_event": {
             "event": "find_flower_timeout"
           }
@@ -371,10 +359,7 @@
         },
         "minecraft:timer": {
           "looping": false,
-          "time": {
-            "min": 180,
-            "max": 180
-          },
+          "time": 180,
           "time_down_event": {
             "event": "find_hive_timeout",
             "target": "self"
@@ -384,10 +369,7 @@
       "hive_full": {
         "minecraft:timer": {
           "looping": false,
-          "time": {
-            "min": 5,
-            "max": 20
-          },
+          "time": [5, 20],
           "randomInterval": true,
           "time_down_event": {
             "event": "find_hive_event",
@@ -489,7 +471,7 @@
               "display_on_screen_animation": true
             }
           ],
-          "remove_effects": ["poison"]
+          "remove_effects": "poison"
         },
         "minecraft:behavior.timer_flag_1": {
           "priority": 0,
@@ -516,7 +498,7 @@
               "display_on_screen_animation": true
             }
           ],
-          "remove_effects": ["wither"]
+          "remove_effects": "wither"
         },
         "minecraft:behavior.timer_flag_1": {
           "priority": 0,
@@ -590,10 +572,7 @@
         "y_dist": 8,
         "y_offset": -1,
         "interval": 1,
-        "hover_height": {
-          "min": 1,
-          "max": 4
-        }
+        "hover_height": [1, 4]
       },
       "minecraft:leashable": {},
       "minecraft:balloonable": {
@@ -716,7 +695,7 @@
                   },
                   {
                     "test": "has_equipment",
-                    "domain": "interaction_hand",
+                    "domain": "hand",
                     "subject": "other",
                     "value": "minecraft:open_eyeblossom"
                   }
@@ -739,7 +718,7 @@
                   },
                   {
                     "test": "has_equipment",
-                    "domain": "interaction_hand",
+                    "domain": "hand",
                     "subject": "other",
                     "value": "minecraft:wither_rose"
                   }

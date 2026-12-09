@@ -1,5 +1,5 @@
 {
-  "format_version": "1.27.0",
+  "format_version": "1.26.50",
   "minecraft:entity": {
     "description": {
       "identifier": "minecraft:nautilus",
@@ -332,47 +332,47 @@
         "minecraft:healable": {
           "items": [
             {
-              "item": "minecraft:pufferfish_bucket",
+              "item": "pufferfish_bucket",
               "result_item": "water_bucket:0",
               "heal_amount": 2
             },
             {
-              "item": "minecraft:cod_bucket",
+              "item": "cod_bucket",
               "result_item": "water_bucket:0",
               "heal_amount": 4
             },
             {
-              "item": "minecraft:salmon_bucket",
+              "item": "salmon_bucket",
               "result_item": "water_bucket:0",
               "heal_amount": 4
             },
             {
-              "item": "minecraft:tropical_fish_bucket",
+              "item": "tropical_fish_bucket",
               "result_item": "water_bucket:0",
               "heal_amount": 2
             },
             {
-              "item": "minecraft:fish",
+              "item": "fish",
               "heal_amount": 4
             },
             {
-              "item": "minecraft:salmon",
+              "item": "salmon",
               "heal_amount": 4
             },
             {
-              "item": "minecraft:clownfish",
+              "item": "clownfish",
               "heal_amount": 2
             },
             {
-              "item": "minecraft:pufferfish",
+              "item": "pufferfish",
               "heal_amount": 2
             },
             {
-              "item": "minecraft:cooked_fish",
+              "item": "cooked_fish",
               "heal_amount": 10
             },
             {
-              "item": "minecraft:cooked_salmon",
+              "item": "cooked_salmon",
               "heal_amount": 12
             }
           ]
@@ -392,12 +392,10 @@
           ],
           "on_rider_enter_event": "minecraft:on_mount",
           "on_rider_exit_event": "minecraft:on_dismount",
-          "seats": [
-            {
-              "position": [ 0.0, 0.925, 0.0 ],
-              "third_person_camera_radius": 7.0
-            }
-          ]
+          "seats": {
+            "position": [ 0.0, 0.925, 0.0 ],
+            "third_person_camera_radius": 7.0
+          }
         },
         "minecraft:inventory": {
           "container_type": "horse"
@@ -447,7 +445,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "saddle"
                     },
                     {
@@ -476,7 +474,7 @@
                     {
                       "test": "has_equipment_tag",
                       "subject": "player",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "minecraft:nautilus_armor"
                     },
                     {
@@ -510,7 +508,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "shears"
                     },
                     {
@@ -547,7 +545,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "shears"
                     },
                     {

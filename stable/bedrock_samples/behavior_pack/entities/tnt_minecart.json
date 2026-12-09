@@ -1,5 +1,5 @@
 {
-  "format_version": "1.27.0",
+  "format_version": "1.26.30",
   "minecraft:entity": {
     "description": {
       "identifier": "minecraft:tnt_minecart",
@@ -30,7 +30,8 @@
         ],
         "default_values": {
           "max_dropped_ticks": 20,
-          "max_optimized_distance": 60.0
+          "max_optimized_distance": 60.0,
+          "use_motion_prediction_hints": true
         }
       },
       "minecraft:is_stackable": {},
@@ -42,8 +43,7 @@
             "strength_multiplier": 0.1,
             "min_distance": 0.01,
             "push_scale_self": 0.5,
-            "push_scale_other": 0.25,
-            "require_collision_overlap": false
+            "push_scale_other": 0.25
           }
         ]
       },
@@ -81,13 +81,13 @@
                   ],
                   "any_of": [
                     {
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "subject": "other",
                       "test": "has_equipment",
                       "value": "fireball:0"
                     },
                     {
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "subject": "other",
                       "test": "has_equipment",
                       "value": "flint_and_steel"
@@ -96,7 +96,7 @@
                 },
                 "target": "self"
               },
-              "play_sounds": ["ignite"],
+              "play_sounds": "ignite",
               "swing": true
             },
             {
