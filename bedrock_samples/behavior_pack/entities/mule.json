@@ -1,5 +1,5 @@
 {
-  "format_version": "1.27.0",
+  "format_version": "1.26.30",
   "minecraft:entity": {
     "description": {
       "identifier": "minecraft:mule",
@@ -80,11 +80,9 @@
           "seat_count": 1,
           "family_types": ["player", "baby_undead"],
           "interact_text": "action.interact.mount",
-          "seats": [
-            {
-              "position": [0.0, 0.975, -0.2]
-            }
-          ]
+          "seats": {
+            "position": [0.0, 0.975, -0.2]
+          }
         },
         "minecraft:behavior.mount_pathing": {
           "priority": 2,
@@ -178,11 +176,9 @@
           "crouching_skip_interact": true,
           "family_types": ["player"],
           "interact_text": "action.interact.ride.horse",
-          "seats": [
-            {
-              "position": [0.0, 0.975, -0.2]
-            }
-          ]
+          "seats": {
+            "position": [0.0, 0.975, -0.2]
+          }
         },
         "minecraft:inventory": {
           "inventory_size": 16,
@@ -193,14 +189,14 @@
         "minecraft:interact": {
           "interactions": [
             {
-              "play_sounds": ["armor.equip_generic"],
+              "play_sounds": "armor.equip_generic",
               "on_interact": {
                 "filters": {
                   "all_of": [
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "chest"
                     },
                     {
@@ -230,7 +226,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "saddle"
                     },
                     {
@@ -264,7 +260,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "shears"
                     },
                     {
@@ -279,7 +275,7 @@
               "drop_item_slot": "0",
               "drop_item_y_offset": 1.1,
               "interact_text": "action.interact.removesaddle",
-              "play_sounds": ["unsaddle"],
+              "play_sounds": "unsaddle",
               "vibration": "shear"
             }
           ]
@@ -303,7 +299,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "saddle"
                     },
                     {
@@ -342,7 +338,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "shears"
                     },
                     {
@@ -357,7 +353,7 @@
               "drop_item_slot": "0",
               "drop_item_y_offset": 1.1,
               "interact_text": "action.interact.removesaddle",
-              "play_sounds": ["unsaddle"],
+              "play_sounds": "unsaddle",
               "vibration": "shear"
             }
           ]

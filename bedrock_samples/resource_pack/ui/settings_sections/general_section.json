@@ -5640,7 +5640,7 @@
     "controls": [
       {
         "year_text_box@settings_common.option_text_edit": {
-          "$option_label": "Year",
+          "$option_label": "options.dev_overrideDateYear",
           "$max_text_edit_length": 4,
           "$text_box_name": "dev_date_year_override_text_box",
           "$option_binding_name": "#dev_date_year_override"
@@ -5657,7 +5657,7 @@
       },
       {
         "month_text_box@settings_common.option_text_edit": {
-          "$option_label": "Month",
+          "$option_label": "options.dev_overrideDateMonth",
           "$max_text_edit_length": 2,
           "$text_box_name": "dev_date_month_override_text_box",
           "$option_binding_name": "#dev_date_month_override"
@@ -5674,7 +5674,7 @@
       },
       {
         "day_text_box@settings_common.option_text_edit": {
-          "$option_label": "Day",
+          "$option_label": "options.dev_overrideDateDay",
           "$max_text_edit_length": 2,
           "$text_box_name": "dev_date_day_override_text_box",
           "$option_binding_name": "#dev_date_day_override"
@@ -5691,7 +5691,7 @@
       },
       {
         "hour_text_box@settings_common.option_text_edit": {
-          "$option_label": "Hour",
+          "$option_label": "options.dev_overrideDateHour",
           "$max_text_edit_length": 2,
           "$text_box_name": "dev_date_hour_override_text_box",
           "$option_binding_name": "#dev_date_hour_override"
@@ -5708,7 +5708,7 @@
       },
       {
         "minute_text_box@settings_common.option_text_edit": {
-          "$option_label": "Minute",
+          "$option_label": "options.dev_overrideDateMinute",
           "$max_text_edit_length": 2,
           "$text_box_name": "dev_date_minute_override_text_box",
           "$option_binding_name": "#dev_date_minute_override"
@@ -5722,13 +5722,13 @@
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#timezonetype_radio_local",
-          "$radio_label_text": "Edit in Local Time"
+          "$radio_label_text": "options.dev.timeZoneType.local"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#timezonetype_radio_utc",
-          "$radio_label_text": "Edit in UTC"
+          "$radio_label_text": "options.dev.timeZoneType.utc"
         }
       }
     ]
@@ -5746,7 +5746,7 @@
       },
       {
         "display_override_datetime_option_toggle@settings_common.option_toggle": {
-          "$option_label": "Display Datetime",
+          "$option_label": "options.dev_displayOverrideDatetime",
           "$option_binding_name": "#dev_display_override_datetime",
           "$option_enabled_binding_name": "#dev_display_override_datetime_enabled",
           "$toggle_name": "dev_display_override_datetime"
@@ -5754,7 +5754,7 @@
       },
       {
         "option_toggle_date_override@settings_common.option_toggle": {
-          "$option_label": "Use Override Date",
+          "$option_label": "options.dev_useOverrideDate",
           "$option_binding_name": "#dev_use_override_date",
           "$option_enabled_binding_name": "#dev_use_override_date_enabled",
           "$toggle_name": "dev_use_override_date"
@@ -5781,7 +5781,7 @@
           "controls": [
             {
               "load_override_date_option_toggle@settings_common.option_toggle": {
-                "$option_label": "Load Override Date At Launch",
+                "$option_label": "options.dev_loadOverrideDate",
                 "$option_binding_name": "#dev_load_override_date",
                 "$option_enabled_binding_name": "#dev_load_override_date_enabled",
                 "$toggle_name": "dev_load_override_date"
@@ -5789,7 +5789,7 @@
             },
             {
               "select_dropdown@settings_common.option_dropdown": {
-                "$option_label": "Override Editor Timezone Type",
+                "$option_label": "options.dev.timeZoneType",
                 "$dropdown_content": "general_section.timezonetype_dropdown_content",
                 "$dropdown_area": "content_area",
                 "$dropdown_name": "timezonetype_dropdown",
@@ -5809,7 +5809,7 @@
             {
               "override_time_scale_option@settings_common.option_text_edit": {
                 "$option_text_edit_control_size": [ "40px", "25px" ],
-                "$option_label": "Scale Speed That Time Passes (Min: 1, Default: 1)",
+                "$option_label": "options.dev_overrideTimeScale",
                 "$option_label_alignment": "left",
                 "$max_text_edit_length": 5,
                 "$text_box_name": "dev_override_time_scale_text_box",
@@ -5820,7 +5820,7 @@
             {
               "reset_time_button@settings_common.action_button": {
                 "$pressed_button_name": "dev_reset_date_button",
-                "$button_text": "Reset Override Date"
+                "$button_text": "options.dev_resetOverrideDate"
               }
             },
             {
@@ -5851,7 +5851,7 @@
           "controls": [
             {
               "option_dev_show_display_logged_error_marketplace@settings_common.option_toggle": {
-                "$option_label": "Marketplace errors",
+                "$option_label": "options.dev_show_display_logged_error_marketplace",
                 "$option_binding_name": "#dev_show_display_logged_error_marketplace",
                 "$option_enabled_binding_name": "#dev_show_display_logged_error_marketplace_enabled",
                 "$toggle_name": "dev_show_display_logged_error_marketplace"
@@ -5859,7 +5859,7 @@
             },
             {
               "option_dev_show_display_logged_error_ui@settings_common.option_toggle": {
-                "$option_label": "UI errors",
+                "$option_label": "options.dev_show_display_logged_error_ui",
                 "$option_binding_name": "#dev_show_display_logged_error_ui",
                 "$option_enabled_binding_name": "#dev_show_display_logged_error_ui_enabled",
                 "$toggle_name": "dev_show_display_logged_error_ui"
@@ -5867,7 +5867,7 @@
             },
             {
               "option_dev_show_display_logged_error_osi@settings_common.option_toggle": {
-                "$option_label": "OSI errors",
+                "$option_label": "options.dev_show_display_logged_error_osi",
                 "$option_binding_name": "#dev_show_display_logged_error_osi",
                 "$option_enabled_binding_name": "#dev_show_display_logged_error_osi_enabled",
                 "$toggle_name": "dev_show_display_logged_error_osi"
@@ -5875,7 +5875,7 @@
             },
             {
               "option_dev_show_display_logged_error_other@settings_common.option_toggle": {
-                "$option_label": "Other errors",
+                "$option_label": "options.dev_show_display_logged_error_other",
                 "$option_binding_name": "#dev_show_display_logged_error_other",
                 "$option_enabled_binding_name": "#dev_show_display_logged_error_other_enabled",
                 "$toggle_name": "dev_show_display_logged_error_other"
@@ -5910,7 +5910,7 @@
       },
       {
         "display_override_xbox_sandbox_toggle_windows@settings_common.option_toggle": {
-          "$option_label": "Override Xbox Sandbox (OS controlled on Windows)",
+          "$option_label": "options.dev_overrideXboxEnvironmentWindows",
           "$option_binding_name": "#dev_override_xbox_sandbox",
           "$option_enabled_binding_name": "#dev_override_xbox_sandbox_enabled",
           "$toggle_name": "dev_override_xbox_sandbox",
@@ -5924,7 +5924,7 @@
       },
       {
         "display_override_xbox_sandbox_toggle@settings_common.option_toggle": {
-          "$option_label": "Override Xbox Sandbox (requires restart)",
+          "$option_label": "options.dev_overrideXboxEnvironment",
           "$option_binding_name": "#dev_override_xbox_sandbox",
           "$option_enabled_binding_name": "#dev_override_xbox_sandbox_enabled",
           "$toggle_name": "dev_override_xbox_sandbox",
@@ -5957,7 +5957,7 @@
           "controls": [
             {
               "option_dropdown_xbox@settings_common.option_dropdown": {
-                "$option_label": "Xbox Sandbox Environment (requires restart)",
+                "$option_label": "options.dev_xboxEnvironment",
                 "$dropdown_content": "general_section.dev_xbox_environment_dropdown_content",
                 "$dropdown_area": "content_area",
                 "$dropdown_name": "dev_xbox_environment_dropdown",
@@ -5994,7 +5994,7 @@
             {
               "update_override_version_button@settings_common.action_button": {
                 "$pressed_button_name": "dev_update_override_version_button",
-                "$button_text": "Update Client Version Override"
+                "$button_text": "options.dev_updateVersionOverride"
               }
             }
           ],
@@ -6034,7 +6034,7 @@
     "controls": [
       {
         "major_version_text_box@settings_common.option_text_edit": {
-          "$option_label": "Major",
+          "$option_label": "options.dev_overrideVersionMajor",
           "$max_text_edit_length": 1,
           "$text_box_name": "dev_version_major_override_text_box",
           "$option_binding_name": "#dev_version_major_override"
@@ -6045,7 +6045,7 @@
       },
       {
         "minor_version_text_box@settings_common.option_text_edit": {
-          "$option_label": "Minor",
+          "$option_label": "options.dev_overrideVersionMinor",
           "$max_text_edit_length": 2,
           "$text_box_name": "dev_version_minor_override_text_box",
           "$option_binding_name": "#dev_version_minor_override"
@@ -6056,7 +6056,7 @@
       },
       {
         "patch_version_text_box@settings_common.option_text_edit": {
-          "$option_label": "Patch",
+          "$option_label": "options.dev_overrideVersionPatch",
           "$max_text_edit_length": 3,
           "$text_box_name": "dev_version_patch_override_text_box",
           "$option_binding_name": "#dev_version_patch_override"
@@ -6084,7 +6084,7 @@
           "controls": [
             {
               "option_toggle_treatment_override@settings_common.option_toggle": {
-                "$option_label": "Override Experimental Treatments",
+                "$option_label": "options.dev_experimentalTreatment",
                 "$option_binding_name": "#dev_show_override_treatments",
                 "$option_enabled_binding_name": "#dev_show_override_treatments_enabled",
                 "$toggle_name": "dev_show_override_treatments"
@@ -6108,42 +6108,11 @@
                 ],
                 "controls": [
                   {
-                    "prod_treatment_overrides_warning": {
-                      "type": "label",
-                      "size": [ "100%", "default" ],
-                      "color": "$warning_text_color",
-                      "text": "Treatment tags in Prod only work for accounts in mc-auth-allow-treatment-overrides. If your tags are not taking effect, confirm that your account has production treatment-override access.",
-                      "bindings": [
-                        {
-                          "binding_name": "#dev_treatment_overrides_prod_warning_visible",
-                          "binding_name_override": "#visible"
-                        }
-                      ]
-                    }
-                  },
-                  {
-                    "unreturned_treatment_overrides_warning": {
-                      "type": "label",
-                      "size": [ "100%", "default" ],
-                      "color": "$warning_text_color",
-                      "text": "#dev_unreturned_treatment_overrides",
-                      "bindings": [
-                        {
-                          "binding_name": "#dev_unreturned_treatment_overrides"
-                        },
-                        {
-                          "binding_name": "#dev_unreturned_treatment_overrides_visible",
-                          "binding_name_override": "#visible"
-                        }
-                      ]
-                    }
-                  },
-                  {
                     "apply_treatments_warning": {
                       "type": "label",
                       "size": [ "100%", "default" ],
                       "color": "$warning_text_color",
-                      "text": "We cannot change treatment packs while in a world",
+                      "text": "options.dev_applyTreatmentsDisabled",
                       "bindings": [
                         {
                           "binding_name": "(not #dev_can_apply_treatments)",
@@ -6156,7 +6125,7 @@
                     "apply_treatments_button@common_buttons.light_text_button": {
                       "$pressed_button_name": "button.apply_treatments",
                       "size": [ "100%", 30 ],
-                      "$button_text": "Rebuild Treatment Pack Stack",
+                      "$button_text": "options.dev_applyTreatments",
                       "bindings": [
                         {
                           "binding_name": "#dev_can_apply_treatments",
@@ -6174,7 +6143,7 @@
                         {
                           "text_edit_treatment@settings_common.option_text_edit": {
                             "$option_generic_panel_size": [ "fill", "100%c" ],
-                            "$option_label": "Add Treatment Id",
+                            "$option_label": "options.dev_addTreatmentId",
                             "$text_box_name": "dev_treatment_id",
                             "$option_binding_name": "#dev_treatment_id",
                             "$option_enabled_binding_name": "#dev_treatment_id_enabled",
@@ -6193,7 +6162,7 @@
                                   "offset": [ 0, 1 ],
                                   "anchor_from": "bottom_right",
                                   "anchor_to": "bottom_right",
-                                  "$button_text": "Add"
+                                  "$button_text": "options.dev_addLabel"
                                 }
                               }
                             ]
@@ -6212,14 +6181,14 @@
                           "reset_to_default@common_buttons.light_text_button": {
                             "size": [ "50%", "100%" ],
                             "$pressed_button_name": "button.reset_to_default_treatments",
-                            "$button_text": "Reset To Default"
+                            "$button_text": "options.dev_resetToDefault"
                           }
                         },
                         {
                           "clear_treatments@common_buttons.light_text_button": {
                             "size": [ "50%", "100%" ],
                             "$pressed_button_name": "button.clear_treatment_list",
-                            "$button_text": "Clear"
+                            "$button_text": "options.dev_clearFlights"
                           }
                         }
                       ]
@@ -6236,7 +6205,7 @@
                     "treatments_label": {
                       "type": "label",
                       "offset": [ 3, 0 ],
-                      "text": "Current Treatments",
+                      "text": "options.dev_currentTreatmentsTitle",
                       "text_alignment": "left",
                       "color": "$body_text_color",
                       "layer": 1
@@ -6268,7 +6237,7 @@
                     "treatments_label": {
                       "type": "label",
                       "offset": [ 3, 0 ],
-                      "text": "Unused Treatments",
+                      "text": "options.dev_unusedTreatmentsTitle",
                       "text_alignment": "left",
                       "color": "$body_text_color",
                       "layer": 1
@@ -6321,7 +6290,7 @@
           "controls": [
             {
               "option_toggle_configuration_override@settings_common.option_toggle": {
-                "$option_label": "Override Configurations",
+                "$option_label": "options.dev_experimentalConfigurations",
                 "$option_binding_name": "#dev_show_override_configurations",
                 "$option_enabled_binding_name": "#dev_show_override_configurations_enabled",
                 "$toggle_name": "dev_show_override_configurations"
@@ -6353,7 +6322,7 @@
                         {
                           "text_edit_configuration@settings_common.option_text_edit": {
                             "$option_generic_panel_size": [ "fill", "100%c" ],
-                            "$option_label": "Add Configuration Id",
+                            "$option_label": "options.dev_addConfigurationId",
                             "$text_box_name": "dev_configuration_id",
                             "$option_binding_name": "#dev_configuration_id",
                             "$option_enabled_binding_name": "#dev_configuration_id_enabled",
@@ -6372,7 +6341,7 @@
                                   "offset": [ 0, 1 ],
                                   "anchor_from": "bottom_right",
                                   "anchor_to": "bottom_right",
-                                  "$button_text": "Add"
+                                  "$button_text": "options.dev_addLabel"
                                 }
                               }
                             ]
@@ -6391,14 +6360,14 @@
                           "reset_to_default@common_buttons.light_text_button": {
                             "size": [ "50%", "100%" ],
                             "$pressed_button_name": "button.reset_to_default_configurations",
-                            "$button_text": "Reset To Default"
+                            "$button_text": "options.dev_resetToDefault"
                           }
                         },
                         {
                           "clear_configurations@common_buttons.light_text_button": {
                             "size": [ "50%", "100%" ],
                             "$pressed_button_name": "button.clear_configuration_list",
-                            "$button_text": "Clear"
+                            "$button_text": "options.dev_clearFlights"
                           }
                         }
                       ]
@@ -6445,7 +6414,7 @@
           "controls": [
             {
               "option_toggle_realms_feature_override@settings_common.option_toggle": {
-                "$option_label": "Override Realms Features",
+                "$option_label": "options.dev_overrideRealmsFeatures",
                 "$option_binding_name": "#dev_show_override_realms_features",
                 "$option_enabled_binding_name": "#dev_show_override_realms_features_enabled",
                 "$toggle_name": "dev_show_override_realms_features"
@@ -6477,7 +6446,7 @@
                         {
                           "text_edit_realms_features@settings_common.option_text_edit": {
                             "$option_generic_panel_size": [ "fill", "100%c" ],
-                            "$option_label": "Add Realms Feature Id",
+                            "$option_label": "options.dev_addRealmsFeatureId",
                             "$text_box_name": "dev_realms_feature_id",
                             "$option_binding_name": "#dev_realms_feature_id",
                             "$option_enabled_binding_name": "#dev_realms_feature_id_enabled",
@@ -6496,7 +6465,7 @@
                                   "offset": [ 0, 1 ],
                                   "anchor_from": "bottom_right",
                                   "anchor_to": "bottom_right",
-                                  "$button_text": "Add"
+                                  "$button_text": "options.dev_addLabel"
                                 }
                               }
                             ]
@@ -6515,14 +6484,14 @@
                           "reset_to_default@common_buttons.light_text_button": {
                             "size": [ "50%", "100%" ],
                             "$pressed_button_name": "button.reset_to_default_realms_features",
-                            "$button_text": "Reset To Default"
+                            "$button_text": "options.dev_resetToDefault"
                           }
                         },
                         {
                           "clear_realms_features@common_buttons.light_text_button": {
                             "size": [ "50%", "100%" ],
                             "$pressed_button_name": "button.clear_realms_feature_list",
-                            "$button_text": "Clear"
+                            "$button_text": "options.dev_clearFlights"
                           }
                         }
                       ]
@@ -6539,7 +6508,7 @@
                     "realms_features_label": {
                       "type": "label",
                       "offset": [ 3, 0 ],
-                      "text": "Enabled Realms Feature Flags",
+                      "text": "options.dev_currentRealmsFeaturesTitle",
                       "text_alignment": "left",
                       "color": "$body_text_color",
                       "layer": 1
@@ -6571,7 +6540,7 @@
                     "realms_features_label": {
                       "type": "label",
                       "offset": [ 3, 0 ],
-                      "text": "Disabled Realms Feature Flags",
+                      "text": "options.dev_unusedRealmsFeaturesTitle",
                       "text_alignment": "left",
                       "color": "$body_text_color",
                       "layer": 1
@@ -6903,7 +6872,7 @@
     "controls": [
       {
         "select_store_dropdown@settings_common.option_dropdown": {
-          "$option_label": "Select Windows Store (Restart Required)",
+          "$option_label": "options.dev.windowsStore",
           "$dropdown_content": "general_section.windows_store_dropdown_content",
           "$dropdown_area": "content_area",
           "$dropdown_name": "windows_store_dropdown",
@@ -6919,7 +6888,7 @@
           "text_alignment": "left",
           "color": "$body_text_color",
           "layer": 1,
-          "text": "Currently Active Stores:"
+          "text": "options.dev.stores"
         }
       },
       {
@@ -6951,19 +6920,19 @@
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#windows_store_mode_radio_auto",
-          "$radio_label_text": "Automatic"
+          "$radio_label_text": "options.dev.windowsStore.auto"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#windows_store_mode_radio_v6",
-          "$radio_label_text": "Legacy Windows Store - V6"
+          "$radio_label_text": "options.dev.windowsStore.v6"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#windows_store_mode_radio_v8",
-          "$radio_label_text": "OneStore - V8"
+          "$radio_label_text": "options.dev.windowsStore.v8"
         }
       }
     ]
@@ -7271,7 +7240,7 @@
       {
         "option_discovery_environment@settings_common.option_dropdown": {
           "$ignored": "$creator_build",
-          "$option_label": "Discovery Environment (Requires Restart)",
+          "$option_label": "options.discoveryEnvironment",
           "$dropdown_content": "general_section.dev_discovery_environment_dropdown_content",
           "$dropdown_area": "content_area",
           "$dropdown_name": "dev_discovery_environment_dropdown",
@@ -7292,7 +7261,7 @@
                 "controls": [
                   {
                     "option_toggle_discovery_override@settings_common.option_toggle": {
-                      "$option_label": "Override Service Endpoints",
+                      "$option_label": "options.dev_showDiscoveryOverridePanel",
                       "$option_binding_name": "#dev_show_discovery_overrides",
                       "$option_enabled_binding_name": "#dev_show_discovery_overrides_enabled",
                       "$toggle_name": "dev_show_discovery_overrides"
@@ -7318,7 +7287,7 @@
                         {
                           "text_edit_discovery_override_service_name@settings_common.option_text_edit": {
                             "$option_generic_panel_size": [ "100%", "100%c" ],
-                            "$option_label": "Service Name (safety, persona, etc.)",
+                            "$option_label": "options.dev_discoveryOverrideServiceName",
                             "$text_box_name": "dev_discovery_override_service_name",
                             "$option_binding_name": "#dev_discovery_override_service_name",
                             "$option_enabled_binding_name": "#dev_discovery_override_service_name_enabled",
@@ -7327,7 +7296,7 @@
                         },
                         {
                           "service_override_type@settings_common.option_dropdown": {
-                            "$option_label": "Override Type",
+                            "$option_label": "options.dev_serviceOverrideType",
                             "$dropdown_content": "general_section.dev_service_override_type_dropdown_content",
                             "$dropdown_area": "content_area",
                             "$dropdown_name": "dev_service_override_type_dropdown",
@@ -7338,7 +7307,7 @@
                         {
                           "text_edit_discovery_override_service_branch@settings_common.option_text_edit": {
                             "$option_generic_panel_size": [ "100%", "100%c" ],
-                            "$option_label": "Branch",
+                            "$option_label": "options.dev_discoveryOverrideServiceBranch",
                             "$text_box_name": "dev_discovery_override_branch",
                             "$option_binding_name": "#dev_discovery_override_branch",
                             "$max_text_edit_length": 256,
@@ -7353,7 +7322,7 @@
                         {
                           "text_edit_discovery_override_service_custom@settings_common.option_text_edit": {
                             "$option_generic_panel_size": [ "100%", "100%c" ],
-                            "$option_label": "URL",
+                            "$option_label": "options.dev_discoveryOverrideServiceCustom",
                             "$text_box_name": "dev_discovery_override_custom",
                             "$option_binding_name": "#dev_discovery_override_custom",
                             "$max_text_edit_length": 256,
@@ -7375,14 +7344,14 @@
                                 "reset_endpoint_override@common_buttons.light_text_button": {
                                   "size": [ "50%", "100%" ],
                                   "$pressed_button_name": "button.reset_to_default_endpoint_override",
-                                  "$button_text": "Clear"
+                                  "$button_text": "options.dev_clearFlights"
                                 }
                               },
                               {
                                 "apply_endpoint_override@common_buttons.light_text_button": {
                                   "size": [ "50%", "100%" ],
                                   "$pressed_button_name": "button.apply_endpoint_override",
-                                  "$button_text": "Apply"
+                                  "$button_text": "options.dev_apply"
                                 }
                               }
                             ]
@@ -7417,7 +7386,7 @@
                           "reset_all_endpoint_overrides_button@common_buttons.light_text_button": {
                             "$pressed_button_name": "button.reset_all_endpoint_overrides",
                             "size": [ "100%", 30 ],
-                            "$button_text": "Reset All Endpoints",
+                            "$button_text": "options.dev_resetAllEndpointOverrides",
                             "bindings": [
                               {
                                 "binding_name": "#show_reset_all_endpoint_overrides_button",
@@ -7451,9 +7420,9 @@
     "$glyph_texture": "textures/ui/debug_glyph",
     "$glyph_color_texture": "textures/ui/debug_glyph_color",
     "$glyph_size": [ 15, 15 ],
-    "$button_text": "Debug",
+    "$button_text": "options.debug",
     "$toggle_property_bag": {
-      "#panel_title": "Developer Options"
+      "#panel_title": "options.debugTitle"
     }
   },
 
@@ -7520,7 +7489,7 @@
       },
       {
         "option_toggle_dev_console_button_0@settings_common.option_toggle": {
-          "$option_label": "Show dev console button",
+          "$option_label": "options.dev_showDevConsoleButton",
           "$option_binding_name": "#dev_show_dev_console_button",
           "$option_enabled_binding_name": "#dev_show_dev_console_button_enabled",
           "$toggle_name": "dev_show_dev_console_button"
@@ -7528,7 +7497,7 @@
       },
       {
         "option_toggle_assertions_debug_break@settings_common.option_toggle": {
-          "$option_label": "Assertions break in the debugger",
+          "$option_label": "options.dev_assertions_debug_break",
           "$option_binding_name": "#dev_assertions_debug_break",
           "$option_enabled_binding_name": "#dev_assertions_debug_break_enabled",
           "$toggle_name": "dev_assertions_debug_break"
@@ -7536,7 +7505,7 @@
       },
       {
         "option_toggle_assertions_show_dialog@settings_common.option_toggle": {
-          "$option_label": "Assertions show a modal dialog",
+          "$option_label": "options.dev_assertions_show_dialog",
           "$option_binding_name": "#dev_assertions_show_dialog",
           "$option_enabled_binding_name": "#dev_assertions_show_dialog_enabled",
           "$toggle_name": "dev_assertions_show_dialog"
@@ -7544,7 +7513,7 @@
       },
       {
         "option_dev_show_display_logged_error@settings_common.option_toggle": {
-          "$option_label": "Display logged errors",
+          "$option_label": "options.dev_show_display_logged_error",
           "$option_binding_name": "#dev_show_display_logged_error",
           "$option_enabled_binding_name": "#dev_show_display_logged_error_enabled",
           "$toggle_name": "dev_show_display_logged_error"
@@ -7555,7 +7524,7 @@
       },
       {
         "option_dev_force_trial_mode@settings_common.option_toggle": {
-          "$option_label": "Force enable Trial Mode",
+          "$option_label": "options.dev_force_trial_mode",
           "$option_binding_name": "#dev_force_trial_mode",
           "$option_enabled_binding_name": "#dev_force_trial_mode_enabled",
           "$toggle_name": "dev_force_trial_mode"
@@ -7563,7 +7532,7 @@
       },
       {
         "option_toggle_dev_show_chat_message_attribution@settings_common.option_toggle": {
-          "$option_label": "Show chat message attribution tags",
+          "$option_label": "options.dev_showChatMessageAttribution",
           "$option_binding_name": "#dev_show_chat_message_attribution",
           "$option_enabled_binding_name": "#dev_show_chat_message_attribution_enabled",
           "$toggle_name": "dev_show_chat_message_attribution"
@@ -7661,7 +7630,7 @@
       },
       /*{// Uncomment when the debug UI option is added
   "option_toggle_0_0@settings_common.option_toggle": {
-    "$option_label": "Enable Debug UI",
+    "$option_label": "options.dev_enableDebugUI",
     "$option_binding_name": "#dev_enable_debug_ui",
     "$option_enabled_binding_name": "#dev_enable_debug_ui_enabled",
     "$toggle_name": "dev_enable_debug_ui"
@@ -7677,7 +7646,7 @@
       },
       {
         "option_dropdown_nethernet_logging_verbosity@settings_common.option_dropdown": {
-          "$option_label": "NetherNet Logging Verbosity",
+          "$option_label": "options.dev_nethernet_logging_verbosity",
           "$dropdown_content": "general_section.dev_nethernet_logging_verbosity_dropdown_content",
           "$dropdown_area": "content_area",
           "$dropdown_name": "dev_nethernet_logging_verbosity_dropdown",
@@ -7711,7 +7680,7 @@
       },
       {
         "option_toggle_remote_imgui@settings_common.option_toggle": {
-          "$option_label": "Remote Imgui Enabled",
+          "$option_label": "options.remote_imgui_toggle",
           "$option_binding_name": "#remote_imgui",
           "$option_enabled_binding_name": "#remote_imgui_enabled",
           "$toggle_name": "remote_imgui"
@@ -7719,7 +7688,7 @@
       },
       {
         "option_dropdown_0@settings_common.option_dropdown": {
-          "$option_label": "Enable debug HUD",
+          "$option_label": "options.dev_enableDebugHudOverlay",
           "$dropdown_content": "general_section.dev_debug_hud_dropdown_content",
           "$dropdown_area": "content_area",
           "$dropdown_name": "dev_debug_hud_dropdown",
@@ -7745,7 +7714,7 @@
       {
         "option_toggle_load_unit_test_autocomplete@settings_common.option_toggle": {
           "visible": "(not $test_infrastructure_disabled)",
-          "$option_label": "Load Unit Test Command Autocomplete",
+          "$option_label": "options.dev_loadUnitTestAutocomplete",
           "$option_binding_name": "#load_unit_test_autocomplete",
           "$option_enabled_binding_name": "#load_unit_test_autocomplete_enabled",
           "$toggle_name": "load_unit_test_autocomplete"
@@ -7753,7 +7722,7 @@
       },
       {
         "option_toggle_open_dev_console_on_app_launch@settings_common.option_toggle": {
-          "$option_label": "Open Dev Console Automatically On App Launch",
+          "$option_label": "options.dev_openDevConsoleOnAppLaunch",
           "$option_binding_name": "#open_dev_console_on_app_launch",
           "$option_enabled_binding_name": "#open_dev_console_on_app_launch_enabled",
           "$toggle_name": "open_dev_console_on_app_launch"
@@ -7761,7 +7730,7 @@
       },
       {
         "option_toggle_0_1@settings_common.option_toggle": {
-          "$option_label": "Render bounding box",
+          "$option_label": "options.dev_renderBoundingBox",
           "$option_binding_name": "#dev_render_bounding_box",
           "$option_enabled_binding_name": "#dev_render_bounding_box_enabled",
           "$toggle_name": "dev_render_bounding_box"
@@ -7792,7 +7761,7 @@
       },
       {
         "option_toggle_3@settings_common.option_toggle": {
-          "$option_label": "Render paths",
+          "$option_label": "options.dev_renderPaths",
           "$option_binding_name": "#dev_render_paths",
           "$option_enabled_binding_name": "#dev_render_paths_enabled",
           "$toggle_name": "dev_render_paths"
@@ -7800,7 +7769,7 @@
       },
       {
         "option_toggle_4@settings_common.option_toggle": {
-          "$option_label": "Render goal state",
+          "$option_label": "options.dev_renderGoalState",
           "$option_binding_name": "#dev_render_goal_state",
           "$option_enabled_binding_name": "#dev_render_goal_state_enabled",
           "$toggle_name": "dev_render_goal_state"
@@ -7808,7 +7777,7 @@
       },
       {
         "option_toggle_5@settings_common.option_toggle": {
-          "$option_label": "Reset client ID",
+          "$option_label": "options.dev_resetClientId",
           "$option_binding_name": "#dev_reset_client_id",
           "$option_enabled_binding_name": "#dev_reset_client_id_enabled",
           "$toggle_name": "dev_reset_client_id"
@@ -7816,7 +7785,7 @@
       },
       {
         "option_dropdown_server_chunk_map@settings_common.option_dropdown": {
-          "$option_label": "Chunk Map View Mode",
+          "$option_label": "options.dev_chunkMapMode",
           "$dropdown_content": "general_section.dev_chunkMapMode_content",
           "$option_enabled_binding_name": "#dev_chunk_map_mode_dropdown_enabled",
           "$dropdown_area": "content_area",
@@ -7827,7 +7796,7 @@
       },
       {
         "option_toggle_9@settings_common.option_toggle": {
-          "$option_label": "Render mob info state",
+          "$option_label": "options.dev_renderMobInfoState",
           "$option_binding_name": "#dev_render_mob_info_state",
           "$option_enabled_binding_name": "#dev_render_mob_info_state_enabled",
           "$toggle_name": "dev_render_mob_info_state"
@@ -7835,7 +7804,7 @@
       },
       {
         "option_toggle_disable_render_terrain@settings_common.option_toggle": {
-          "$option_label": "Disable Terrain Drawing",
+          "$option_label": "options.dev_disableRenderTerrain",
           "$option_binding_name": "#dev_disable_render_terrain",
           "$option_enabled_binding_name": "#dev_disable_render_terrain_enabled",
           "$toggle_name": "dev_disable_render_terrain"
@@ -7843,7 +7812,7 @@
       },
       {
         "option_toggle_disable_render_entities@settings_common.option_toggle": {
-          "$option_label": "Disable Entities Drawing",
+          "$option_label": "options.dev_disableRenderEntities",
           "$option_binding_name": "#dev_disable_render_entities",
           "$option_enabled_binding_name": "#dev_disable_render_entities_enabled",
           "$toggle_name": "dev_disable_render_entities"
@@ -7851,7 +7820,7 @@
       },
       {
         "option_toggle_disable_render_blockentities@settings_common.option_toggle": {
-          "$option_label": "Disable Block Entities Drawing",
+          "$option_label": "options.dev_disableRenderBlockEntities",
           "$option_binding_name": "#dev_disable_render_blockentities",
           "$option_enabled_binding_name": "#dev_disable_render_blockentities_enabled",
           "$toggle_name": "dev_disable_render_blockentities"
@@ -7859,7 +7828,7 @@
       },
       {
         "option_toggle_disable_render_particles@settings_common.option_toggle": {
-          "$option_label": "Disable Particles Drawing",
+          "$option_label": "options.dev_disableRenderParticles",
           "$option_binding_name": "#dev_disable_render_particles",
           "$option_enabled_binding_name": "#dev_disable_render_particles_enabled",
           "$toggle_name": "dev_disable_render_particles"
@@ -7867,7 +7836,7 @@
       },
       {
         "option_toggle_disable_render_sky@settings_common.option_toggle": {
-          "$option_label": "Disable Sky Drawing",
+          "$option_label": "options.dev_disableRenderSky",
           "$option_binding_name": "#dev_disable_render_sky",
           "$option_enabled_binding_name": "#dev_disable_render_sky_enabled",
           "$toggle_name": "dev_disable_render_sky"
@@ -7875,7 +7844,7 @@
       },
       {
         "option_toggle_disable_render_weather@settings_common.option_toggle": {
-          "$option_label": "Disable Weather Drawing",
+          "$option_label": "options.dev_disableRenderWeather",
           "$option_binding_name": "#dev_disable_render_weather",
           "$option_enabled_binding_name": "#dev_disable_render_weather_enabled",
           "$toggle_name": "dev_disable_render_weather"
@@ -7883,7 +7852,7 @@
       },
       {
         "option_toggle_disable_render_hud@settings_common.option_toggle": {
-          "$option_label": "Disable Hud Drawing",
+          "$option_label": "options.dev_disableRenderHud",
           "$option_binding_name": "#dev_disable_render_hud",
           "$option_enabled_binding_name": "#dev_disable_render_hud_enabled",
           "$toggle_name": "dev_disable_render_hud"
@@ -7891,7 +7860,7 @@
       },
       {
         "option_toggle_disable_render_item_in_hand@settings_common.option_toggle": {
-          "$option_label": "Disable Item-in-Hand Drawing",
+          "$option_label": "options.dev_disableRenderItemInHand",
           "$option_binding_name": "#dev_disable_render_item_in_hand",
           "$option_enabled_binding_name": "#dev_disable_render_item_in_hand_enabled",
           "$toggle_name": "dev_disable_render_item_in_hand"
@@ -7899,7 +7868,7 @@
       },
       {
         "option_toggle_disable_render_main_menu_cubemap@settings_common.option_toggle": {
-          "$option_label": "Disable Main Menu CubeMap Drawing",
+          "$option_label": "options.dev_disableRenderMainMenuCubeMap",
           "$option_binding_name": "#dev_disable_render_main_menu_cube_map",
           "$option_enabled_binding_name": "#dev_disable_render_main_menu_cube_map_enabled",
           "$toggle_name": "dev_disable_render_main_menu_cube_map"
@@ -7907,7 +7876,7 @@
       },
       {
         "option_toggle_disable_render_main_menu_paperdoll_animation@settings_common.option_toggle": {
-          "$option_label": "Disable Main Menu Paperdoll Animation",
+          "$option_label": "options.dev_disableRenderMainMenuPaperdollAnimation",
           "$option_binding_name": "#dev_disable_render_main_menu_paperdoll_animation",
           "$option_enabled_binding_name": "#dev_disable_render_main_menu_paperdoll_animation_enabled",
           "$toggle_name": "dev_disable_render_main_menu_paperdoll_animation"
@@ -7944,7 +7913,7 @@
       },
       {
         "option_toggle_build_info@settings_common.option_toggle": {
-          "$option_label": "Show build info",
+          "$option_label": "options.dev_showBuildInfo",
           "$option_binding_name": "#dev_show_build_info",
           "$option_enabled_binding_name": "#dev_show_build_info_enabled",
           "$toggle_name": "dev_show_build_info"
@@ -7963,7 +7932,7 @@
       },
       {
         "option_toggle_7@settings_common.option_toggle": {
-          "$option_label": "Enable profiler",
+          "$option_label": "options.dev_enableProfiler",
           "$option_binding_name": "#dev_enable_profiler",
           "$option_enabled_binding_name": "#dev_enable_profiler_enabled",
           "$toggle_name": "dev_enable_profiler"
@@ -7971,7 +7940,7 @@
       },
       {
         "option_toggle_8@settings_common.option_toggle": {
-          "$option_label": "Achievements always enabled (Requires to be outside a game world)",
+          "$option_label": "options.dev_achievementsAlwaysEnabled",
           "$option_binding_name": "#dev_achievements_always_enabled",
           "$option_enabled_binding_name": "#dev_achievements_always_enabled_enabled",
           "$toggle_name": "dev_achievements_always_enabled"
@@ -7979,7 +7948,7 @@
       },
       {
         "option_toggle_game_tip@settings_common.option_toggle": {
-          "$option_label": "Gameplay Tips",
+          "$option_label": "options.dev_game_tip",
           "$option_binding_name": "#dev_game_tip",
           "$option_enabled_binding_name": "#dev_game_tip_enabled",
           "$toggle_name": "dev_game_tip"
@@ -7987,7 +7956,7 @@
       },
       {
         "dev_disable_client_blob_cache_toggle@settings_common.option_toggle": {
-          "$option_label": "Disable Client Blob Cache",
+          "$option_label": "options.dev_disable_client_blob_cache",
           "$option_binding_name": "#dev_disable_client_blob_cache",
           "$option_enabled_binding_name": "#dev_disable_client_blob_cache_enabled",
           "$toggle_name": "dev_disable_client_blob_cache"
@@ -7995,7 +7964,7 @@
       },
       {
         "dev_force_client_blob_cache_toggle@settings_common.option_toggle": {
-          "$option_label": "Force Client Blob Cache On For Local Games",
+          "$option_label": "options.dev_force_client_blob_cache",
           "$option_binding_name": "#dev_force_client_blob_cache",
           "$option_enabled_binding_name": "#dev_force_client_blob_cache_enabled",
           "$toggle_name": "dev_force_client_blob_cache"
@@ -8003,7 +7972,7 @@
       },
       {
         "devquality_dropdown@settings_common.option_dropdown": {
-          "$option_label": "Network conditioner (simulate bad connections)",
+          "$option_label": "options.dev_connection_quality",
           "$dropdown_content": "general_section.dev_quality_dropdown_content",
           "$dropdown_area": "content_area",
           "$dropdown_name": "dev_connection_quality",
@@ -8029,7 +7998,7 @@
       },
       {
         "dev_show_latency_graph_toggle@settings_common.option_toggle": {
-          "$option_label": "Show Latency Graph",
+          "$option_label": "options.dev_show_latency_graph",
           "$option_binding_name": "#dev_show_latency_graph",
           "$option_enabled_binding_name": "#dev_show_latency_graph_enabled",
           "$toggle_name": "dev_show_latency_graph"
@@ -8040,7 +8009,7 @@
       },
       {
         "multithreaded_rendering_toggle@settings_common.option_toggle": {
-          "$option_label": "Enable multithreaded rendering",
+          "$option_label": "options.dev_multithreadedRendering",
           "$option_binding_name": "#multithreaded_rendering",
           "$option_enabled_binding_name": "#multithreaded_rendering_enabled",
           "$toggle_name": "multithreaded_rendering",
@@ -8054,7 +8023,7 @@
       },
       {
         "filewatcher_rendering_toggle@settings_common.option_toggle": {
-          "$option_label": "Enable File Watcher",
+          "$option_label": "options.dev_file_watcher",
           "$option_binding_name": "#file_watcher",
           "$option_enabled_binding_name": "#file_watcher_enabled",
           "$toggle_name": "file_watcher"
@@ -8062,7 +8031,7 @@
       },
       {
         "enable_texture_hot_reloader_toggle@settings_common.option_toggle": {
-          "$option_label": "Enable Texture Hot Reloader",
+          "$option_label": "options.dev_enable_texture_hot_reloader",
           "$option_binding_name": "#enable_texture_hot_reloader",
           "$option_enabled_binding_name": "#texture_hot_reloader_enabled",
           "$toggle_name": "enable_texture_hot_reloader"
@@ -8073,7 +8042,7 @@
       },
       {
         "vsync_dropdown@settings_common.option_dropdown": {
-          "$option_label": "Use VSync",
+          "$option_label": "options.vsync",
           "$dropdown_content": "general_section.vysnc_dropdown_content",
           "$dropdown_area": "content_area",
           "$dropdown_name": "vsync_dropdown",
@@ -8085,7 +8054,7 @@
 
       {
         "sunsetting_use_overrides_toggle@settings_common.option_toggle": {
-          "$option_label": "Enable sunset overrides",
+          "$option_label": "options.dev_sunset_overrides",
           "$option_binding_name": "#dev_use_sunset_overrides",
           "$option_enabled_binding_name": "#dev_use_sunset_overrides_enabled",
           "$toggle_name": "dev_use_sunset_overrides",
@@ -8106,7 +8075,7 @@
       },
       {
         "sunseting_state_toggle@settings_common.option_toggle": {
-          "$option_label": "Treat device as fully sunset",
+          "$option_label": "options.dev_sunset_status",
           "$option_binding_name": "#dev_sunset_state",
           "$option_enabled_binding_name": "#dev_sunset_state_enabled",
           "$toggle_name": "dev_sunset_state",
@@ -8120,7 +8089,7 @@
       },
       {
         "sunsetting_tier_dropdown@settings_common.option_dropdown": {
-          "$option_label": "Sunsetting Tier",
+          "$option_label": "options.dev_sunsetting_tier",
           "$dropdown_content": "general_section.dev_sunsetting_tier_dropdown_content",
           "$dropdown_area": "content_area",
           "$dropdown_name": "dev_sunsetting_tier_dropdown",
@@ -8156,7 +8125,7 @@
         "copy_internal_settings_folder_to_external@settings_common.action_button": {
           "visible": "($copy_interal_storage_button_enabled)",
           "$pressed_button_name": "button.port_internal_files",
-          "$button_text": "Export Settings Folder"
+          "$button_text": "options.dev_folders_portSettingsFolder"
         }
       },
 
@@ -8169,18 +8138,18 @@
       {
         "reset_new_player_flow@settings_common.action_button": {
           "$pressed_button_name": "button.reset_new_player_flow",
-          "$button_text": "Reset New Player Flow (must delete worlds and packs)"
+          "$button_text": "options.dev_reset_new_player_flow"
         }
       },
       {
         "reset_day_one_experience@settings_common.action_button": {
           "$pressed_button_name": "button.reset_day_one_experience",
-          "$button_text": "Reset Day One Experience"
+          "$button_text": "options.dev_reset_day_one_experience"
         }
       },
       {
         "option_text_edit_1@settings_common.option_text_edit": {
-          "$option_label": "Realms Endpoint Payment",
+          "$option_label": "options.dev_realmsEndpointPayment",
           "$text_box_name": "dev_realms_endpoint_payment",
           "$option_binding_name": "#dev_realms_endpoint_payment",
           "$option_enabled_binding_name": "#dev_realms_endpoint_payment_enabled",
@@ -8195,7 +8164,7 @@
       },
       {
         "option_text_edit_2@settings_common.option_text_edit": {
-          "$option_label": "Realms Relying Party",
+          "$option_label": "options.dev_realmsRelyingParty",
           "$text_box_name": "dev_realms_relying_party",
           "$option_binding_name": "#dev_realms_relying_party",
           "$option_enabled_binding_name": "#dev_realms_relying_party_enabled",
@@ -8210,7 +8179,7 @@
       },
       {
         "option_text_edit_3@settings_common.option_text_edit": {
-          "$option_label": "Realms Relying Party Payment",
+          "$option_label": "options.dev_realmsRelyingPartyPayment",
           "$text_box_name": "dev_realms_relying_party_payment",
           "$option_binding_name": "#dev_realms_relying_party_payment",
           "$option_enabled_binding_name": "#dev_realms_relying_party_payment_enabled",
@@ -8417,7 +8386,7 @@
       },
       {
         "realms_without_purchase_toggle@settings_common.option_toggle": {
-          "$option_label": "Create Realm without purchase",
+          "$option_label": "options.dev_createRealmWithoutPurchase",
           "$option_binding_name": "#dev_create_realm_without_purchase",
           "$option_enabled_binding_name": "#dev_create_realm_without_purchase_enabled",
           "$toggle_name": "dev_create_realm_without_purchase"
@@ -8426,7 +8395,7 @@
       {
         "realms_commerce_v2_title": {
           "type": "label",
-          "text": "Realms Commerce V2",
+          "text": "options.dev_realmsCommerceV2",
           "size": [ "100%", "default" ],
           "color": "$body_text_color"
         }
@@ -8439,7 +8408,7 @@
       },
       {
         "realms_commerce_v2_toggle@settings_common.option_toggle": {
-          "$option_label": "Enable Commerce V2",
+          "$option_label": "options.dev_realmsCommerceV2.enabled",
           "$option_binding_name": "#dev_realms_commerce_v2",
           "$option_enabled_binding_name": "#dev_realms_commerce_v2_enabled",
           "$toggle_name": "dev_realms_commerce_v2"
@@ -8504,7 +8473,7 @@
       },
       {
         "option_dropdown_1@settings_common.option_dropdown": {
-          "$option_label": "Realms Environment",
+          "$option_label": "options.dev_realmsEnvironment",
           "$dropdown_content": "general_section.dev_realms_environment_dropdown_content",
           "$dropdown_area": "content_area",
           "$dropdown_name": "dev_realms_environment_dropdown",
@@ -8515,7 +8484,7 @@
       },
       {
         "option_dropdown_2@settings_common.option_dropdown": {
-          "$option_label": "Realms SKU",
+          "$option_label": "options.dev_realmsSku",
           "$dropdown_content": "general_section.dev_realms_sku_dropdown_content",
           "$dropdown_area": "content_area",
           "$dropdown_name": "dev_realms_sku_dropdown",
@@ -8526,7 +8495,7 @@
       },
       {
         "option_text_edit_0@settings_common.option_text_edit": {
-          "$option_label": "Realms Endpoint",
+          "$option_label": "options.dev_realmsEndpoint",
           "$text_box_name": "dev_realms_endpoint",
           "$option_binding_name": "#dev_realms_endpoint",
           "$option_enabled_binding_name": "#dev_realms_endpoint_enabled",
@@ -8547,7 +8516,7 @@
           "controls": [
             {
               "option_toggle_realms_features_override@settings_common.option_toggle": {
-                "$option_label": "Display Realms Features",
+                "$option_label": "options.dev_displayRealmsFeaturesPanel",
                 "$option_binding_name": "#dev_display_realms_features_panel",
                 "$option_enabled_binding_name": "#dev_display_realms_features_panel_enabled",
                 "$toggle_name": "dev_display_realms_features_panel"
@@ -8693,7 +8662,7 @@
       },
       {
         "option_toggle_display_marketplace_document_id@settings_common.option_toggle": {
-          "$option_label": "Show Marketplace Document Id",
+          "$option_label": "options.dev_displayMarketplaceDocumentId",
           "$option_binding_name": "#dev_show_doc_id",
           "$option_enabled_binding_name": "#dev_show_doc_id_enabled",
           "$toggle_name": "dev_show_doc_id"
@@ -8736,25 +8705,25 @@
       {
         "option_clear_store_cache_button@settings_common.action_button": {
           "$pressed_button_name": "dev_clear_store_cache_button",
-          "$button_text": "Clear Marketplace Cache"
+          "$button_text": "options.dev_clearStoreCache"
         }
       },
       {
         "option_clear_all_cache_button@settings_common.action_button": {
           "$pressed_button_name": "dev_clear_all_cache_button",
-          "$button_text": "Clear All Cache"
+          "$button_text": "options.dev_clearAllCache"
         }
       },
       {
         "option_delete_all_personas_button@settings_common.action_button": {
           "$pressed_button_name": "dev_delete_all_personas",
-          "$button_text": "Delete All Personas"
+          "$button_text": "options.dev_deleteAllPersonas"
         }
       },
       {
         "option_delete_legacy_personas_button@settings_common.action_button": {
           "$pressed_button_name": "dev_delete_legacy_persona",
-          "$button_text": "Delete Legacy Persona Slot"
+          "$button_text": "options.dev_deleteLegacyPersona"
         }
       },
       {
@@ -8765,7 +8734,7 @@
       },
       {
         "enable_coin_debug_switch_toggle@settings_common.option_toggle": {
-          "$option_label": "Enable debug eShop purchase when adding coins",
+          "$option_label": "options.dev_switch_coin_debug",
           "$option_binding_name": "#switch_coin_debug",
           "$option_enabled_binding_name": "#switch_coin_debug_enabled",
           "$toggle_name": "switch_coin_debug",
@@ -8803,14 +8772,14 @@
         "reset_entitlements@settings_common.action_button": {
           "enabled": "(not $test_infrastructure_disabled)",
           "$pressed_button_name": "button.reset_entitlements",
-          "$button_text": "Reset All Entitlements"
+          "$button_text": "options.dev_reset_entitlements"
         }
       },
       {
         "reset_wallet@settings_common.action_button": {
           "enabled": "(not $test_infrastructure_disabled)",
           "$pressed_button_name": "button.reset_wallet",
-          "$button_text": "Reset Wallet"
+          "$button_text": "options.dev_reset_wallet"
         }
       }
     ]
@@ -9833,7 +9802,7 @@
       },
       {
         "option_show_touch_control_selection_screen@settings_common.option_toggle": {
-          "$option_label": "Show Touch Control Selection Screen",
+          "$option_label": "options.showTouchControlSelectionScreen",
           "$option_binding_name": "#show_touch_control_selection_screen",
           "$option_enabled_binding_name": "#show_touch_control_selection_screen_enabled",
           "$toggle_name": "show_touch_control_selection_screen"
@@ -9841,7 +9810,7 @@
       },
       {
         "option_reset_on_start@settings_common.option_toggle": {
-          "$option_label": "Reset On Start",
+          "$option_label": "options.resetOnStart",
           "$option_binding_name": "#reset_on_start",
           "$option_enabled_binding_name": "#reset_on_start_enabled",
           "$toggle_name": "reset_on_start"
@@ -10038,7 +10007,7 @@
       {
         "open_ore_ui_info_label": {
           "type": "label",
-          "text": "Require Ore UI test build (--ore-ui-test-build)",
+          "text": "Require full Ore UI build (--ore-ui-full-build)",
           "size": [ "100%", "default" ],
           "color": "$option_description_text_color"
         }
@@ -10050,22 +10019,29 @@
         }
       },
       {
+        "open_ore_ui_docs@settings_common.action_button": {
+          "enabled": "$built_with_ore_ui_docs_and_tests",
+          "$pressed_button_name": "button.open_ore_ui_docs",
+          "$button_text": "Ore UI Design System documentation"
+        }
+      },
+      {
         "open_ore_ui_tests@settings_common.action_button": {
-          "enabled": "$built_with_ore_ui_developer_pages",
+          "enabled": "$built_with_ore_ui_docs_and_tests",
           "$pressed_button_name": "button.open_ore_ui_tests",
           "$button_text": "Ore UI test screens"
         }
       },
       {
         "open_ore_ui_perf@settings_common.action_button": {
-          "enabled": "$built_with_ore_ui_developer_pages",
+          "enabled": "$built_with_ore_ui_docs_and_tests",
           "$pressed_button_name": "button.open_ore_ui_perf",
           "$button_text": "Ore UI performance screens"
         }
       },
       {
         "open_ore_ui_test_modal@settings_common.action_button": {
-          "enabled": "$built_with_ore_ui_developer_pages",
+          "enabled": "$built_with_ore_ui_docs_and_tests",
           "$pressed_button_name": "button.open_ore_ui_test_modal",
           "$button_text": "Ore UI test modal"
         }
@@ -10110,7 +10086,7 @@
       },
       {
         "edu_demo@settings_common.option_toggle": {
-          "$option_label": "Edu Demo (Requires re-sign-in)",
+          "$option_label": "options.dev_eduDemo",
           "$option_binding_name": "#dev_edu_demo",
           "$option_enabled_binding_name": "#dev_edu_demo_enabled",
           "$toggle_name": "dev_edu_demo"
@@ -10118,7 +10094,7 @@
       },
       {
         "edu_ad_debug_panel@settings_common.option_toggle": {
-          "$option_label": "Show EDU Sign In Debug Panel",
+          "$option_label": "options.dev_ad_show_debug_panel",
           "$option_binding_name": "#show_ad_debug_panel_button",
           "$option_enabled_binding_name": "#show_ad_debug_panel_button_enabled",
           "$toggle_name": "show_ad_debug_panel_button"
@@ -10170,11 +10146,38 @@
         }
       },
       {
-        "edu_local_environment_toggle@settings_common.option_toggle": {
-          "$option_label": "Use MESS local environment",
-          "$option_binding_name": "#dev_edu_local_environment",
-          "$option_enabled_binding_name": "#dev_edu_local_environment_enabled",
-          "$toggle_name": "dev_edu_local_environment"
+        "edu_environment_divider": {
+          "type": "panel",
+          "size": [ "100%", "100%c + 14px" ],
+          "controls": [
+            {
+              "section_divider": {
+                "type": "image",
+                "size": [ "100% - 30px", 1 ],
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "layer": 3,
+                "texture": "textures/ui/list_item_divider_line_light"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "edu_environment_spacer": {
+          "type": "panel",
+          "size": [ "100%", 3 ]
+        }
+      },
+      {
+        "edu_env_dropdown@settings_common.option_dropdown": {
+          "$option_label": "options.dev_education_services_environment",
+          "$dropdown_content": "general_section.dev_education_environment_dropdown_content",
+          "$dropdown_area": "content_area",
+          "$dropdown_name": "dev_education_env_dropdown",
+          "$options_dropdown_toggle_label_binding": "#dev_education_env_dropdown_toggle_label",
+          "$option_enabled_binding_name": "#dev_education_env_dropdown_enabled",
+          "$dropdown_scroll_content_size": [ "100%", "200%" ]
         }
       },
       {
@@ -10206,9 +10209,9 @@
     "$glyph_texture": "textures/ui/local_only_storage",
     "$glyph_color_texture": "textures/ui/cloud_only_storage",
     "$glyph_size": [ 15, 15 ],
-    "$button_text": "Flighting Debug",
+    "$button_text": "options.flighting_debug",
     "$toggle_property_bag": {
-      "#panel_title": "Flighting Debug"
+      "#panel_title": "options.flighting_debug"
     }
   },
 
@@ -10234,7 +10237,7 @@
           "controls": [
             {
               "option_toggle_treatment_override@settings_common.option_toggle": {
-                "$option_label": "Display Treatments",
+                "$option_label": "options.dev_displayTreatmentsPanel",
                 "$option_binding_name": "#dev_display_treatments_panel",
                 "$option_enabled_binding_name": "#dev_display_treatments_panel_enabled",
                 "$toggle_name": "dev_display_treatments_panel"
@@ -10254,7 +10257,7 @@
           "controls": [
             {
               "option_toggle_configuration_override@settings_common.option_toggle": {
-                "$option_label": "Display Configurations",
+                "$option_label": "options.dev_displayConfigurationsPanel",
                 "$option_binding_name": "#dev_display_configurations_panel",
                 "$option_enabled_binding_name": "#dev_display_configurations_panel_enabled",
                 "$toggle_name": "dev_display_configurations_panel"
@@ -10339,19 +10342,19 @@
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_xbox_environment_radio_retail",
-          "$radio_label_text": "Retail"
+          "$radio_label_text": "options.dev_xbox_environment.retail"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_xbox_environment_radio_dev",
-          "$radio_label_text": "Dev"
+          "$radio_label_text": "options.dev_xbox_environment.dev"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_xbox_environment_radio_dev_achievement",
-          "$radio_label_text": "Dev achievement"
+          "$radio_label_text": "options.dev_xbox_environment.dev_achievement"
         }
       }
     ]
@@ -10362,31 +10365,31 @@
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_discovery_environment_radio_production",
-          "$radio_label_text": "Production"
+          "$radio_label_text": "options.discoveryEnvironment.production"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_discovery_environment_radio_staging",
-          "$radio_label_text": "Staging"
+          "$radio_label_text": "options.discoveryEnvironment.staging"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_discovery_environment_radio_dev",
-          "$radio_label_text": "Dev [Unstable]"
+          "$radio_label_text": "options.discoveryEnvironment.dev"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_discovery_environment_radio_perf",
-          "$radio_label_text": "Perf [Very Unstable]"
+          "$radio_label_text": "options.discoveryEnvironment.perf"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_discovery_environment_radio_local",
-          "$radio_label_text": "Local"
+          "$radio_label_text": "options.discoveryEnvironment.local"
         }
       }
     ]
@@ -10397,13 +10400,13 @@
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_service_override_type_radio_multibranch",
-          "$radio_label_text": "Multi-branch Deployment"
+          "$radio_label_text": "options.dev_serviceOverrideTypeMultibranch"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_service_override_type_radio_custom",
-          "$radio_label_text": "Custom"
+          "$radio_label_text": "options.dev_serviceOverrideTypeCustom"
         }
       }
     ]
@@ -10414,25 +10417,25 @@
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_realms_environment_radio_production",
-          "$radio_label_text": "Production"
+          "$radio_label_text": "options.dev_realms_environment.production"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_realms_environment_radio_staging",
-          "$radio_label_text": "Staging"
+          "$radio_label_text": "options.dev_realms_environment.staging"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_realms_environment_radio_dev",
-          "$radio_label_text": "Dev"
+          "$radio_label_text": "options.dev_realms_environment.dev"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_realms_environment_radio_local",
-          "$radio_label_text": "Local"
+          "$radio_label_text": "options.dev_realms_environment.local"
         }
       }
     ]
@@ -10442,19 +10445,19 @@
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_realms_sku_radio_production",
-          "$radio_label_text": "Production"
+          "$radio_label_text": "options.dev_realms_sku.production"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_realms_sku_radio_fiveday",
-          "$radio_label_text": "Five Days"
+          "$radio_label_text": "options.dev_realms_sku.fiveday"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_realms_sku_radio_default",
-          "$radio_label_text": "Default"
+          "$radio_label_text": "options.dev_realms_sku.default"
         }
       }
     ]
@@ -10480,37 +10483,37 @@
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_nethernet_logging_verbosity_disabled",
-          "$radio_label_text": "Disabled"
+          "$radio_label_text": "options.dev_nethernet_logging_verbosity.disabled"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_nethernet_logging_verbosity_criticalonly",
-          "$radio_label_text": "Critical Only"
+          "$radio_label_text": "options.dev_nethernet_logging_verbosity.criticalonly"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_nethernet_logging_verbosity_error",
-          "$radio_label_text": "Error"
+          "$radio_label_text": "options.dev_nethernet_logging_verbosity.error"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_nethernet_logging_verbosity_warning",
-          "$radio_label_text": "Warning"
+          "$radio_label_text": "options.dev_nethernet_logging_verbosity.warning"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_nethernet_logging_verbosity_information",
-          "$radio_label_text": "Information"
+          "$radio_label_text": "options.dev_nethernet_logging_verbosity.information"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_nethernet_logging_verbosity_verbose",
-          "$radio_label_text": "Verbose"
+          "$radio_label_text": "options.dev_nethernet_logging_verbosity.verbose"
         }
       }
     ]
@@ -10628,121 +10631,121 @@
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_off",
-          "$radio_label_text": "Off"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.off"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_basic",
-          "$radio_label_text": "Basic"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.basic"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_imgui",
-          "$radio_label_text": "ImGui"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.imgui"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_workerthreads",
-          "$radio_label_text": "Worker threads"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.workerthreads"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_renderchunks",
-          "$radio_label_text": "Render chunks"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.renderchunks"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_profiler",
-          "$radio_label_text": "Profiler"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.profiler"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_texturememory",
-          "$radio_label_text": "Texture Memory"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.texturememory"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_imagememory",
-          "$radio_label_text": "Image Memory"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.imagememory"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_perimagememory",
-          "$radio_label_text": "Per Image Memory"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.perimagememory"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_buffer_memory",
-          "$radio_label_text": "Buffer Memory"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.buffermemory"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_material_memory",
-          "$radio_label_text": "Material Memory"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.materialmemory"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_camera",
-          "$radio_label_text": "Camera"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.camera"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_audio",
-          "$radio_label_text": "Audio"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.audio"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_client_network",
-          "$radio_label_text": "Client Network"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.client_network"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_server_network",
-          "$radio_label_text": "Server Network"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.server_network"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_client_mob_prediction",
-          "$radio_label_text": "Client Mob Prediction"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.client_mob_prediction"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_spatial_packet_optimizations",
-          "$radio_label_text": "Spatial Packet Optimizations"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.spatial_packet_optimizations"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_lock_contention",
-          "$radio_label_text": "Lock Contention"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.lock_contention"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_oreui",
-          "$radio_label_text": "Ore UI"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.OreUI"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#debug_hud_radio_cachestorageusage",
-          "$radio_label_text": "LRU Cache Usage"
+          "$radio_label_text": "options.dev_enableDebugHudOverlay.cachestorageusage"
         }
       }
     ]
@@ -10752,25 +10755,25 @@
       {
         "dev_chunkMapMode_off@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#chunk_map_mode_off",
-          "$radio_label_text": "Off"
+          "$radio_label_text": "options.dev_chunk_map_mode_off"
         }
       },
       {
         "dev_chunkMapMode_full@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#chunk_map_mode_full",
-          "$radio_label_text": "Full"
+          "$radio_label_text": "options.dev_chunk_map_mode_full"
         }
       },
       {
         "dev_chunkMapMode_legend@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#chunk_map_mode_legend",
-          "$radio_label_text": "Legend"
+          "$radio_label_text": "options.dev_chunk_map_mode_legend"
         }
       },
       {
         "dev_chunkMapMode_limited@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#chunk_map_mode_limited",
-          "$radio_label_text": "Limited"
+          "$radio_label_text": "options.dev_chunk_map_mode_limited"
         }
       }
     ]
@@ -10780,37 +10783,37 @@
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_connection_off",
-          "$radio_label_text": "Off - In-memory connection enabled for local play"
+          "$radio_label_text": "options.dev_connection_off"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_connection_nolimit",
-          "$radio_label_text": "Full network stack enabled - No limits"
+          "$radio_label_text": "options.dev_connection_nolimit"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_connection_4g",
-          "$radio_label_text": "4G - 15Mbps, 100ms latency, 1% packet loss"
+          "$radio_label_text": "options.dev_connection_4g"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_connection_3g",
-          "$radio_label_text": "3G - 1.5Mbps, 200ms latency, 2% packet loss"
+          "$radio_label_text": "options.dev_connection_3g"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_connection_slow",
-          "$radio_label_text": "Slow - 400Kbps, 300ms latency, 3% packet loss"
+          "$radio_label_text": "options.dev_connection_slow"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#dev_connection_veryslow",
-          "$radio_label_text": "Very slow - 200Kbps, 400ms latency, 4% packet loss"
+          "$radio_label_text": "options.dev_connection_veryslow"
         }
       }
     ]
@@ -10820,19 +10823,19 @@
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#vsync_off",
-          "$radio_label_text": "No Vertical Sync"
+          "$radio_label_text": "options.vsync.off"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#vsync_on",
-          "$radio_label_text": "Vertical Sync"
+          "$radio_label_text": "options.vsync.on"
         }
       },
       {
         "@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#vsync_adaptive",
-          "$radio_label_text": "Adaptive Vertical Sync"
+          "$radio_label_text": "options.vsync.adaptive"
         }
       }
     ]
@@ -10895,48 +10898,82 @@
       }
     ]
   },
+  "dev_education_environment_dropdown_content@settings_common.option_radio_dropdown_group": {
+    "$radio_buttons": [
+      {
+        "education_environment_dev@settings_common.radio_with_label": {
+          "$toggle_state_binding_name": "#education_environment_dev",
+          "$radio_label_text": "options.dev_education_environment.dev"
+        }
+      },
+      {
+        "education_environment_staging@settings_common.radio_with_label": {
+          "$toggle_state_binding_name": "#education_environment_staging",
+          "$radio_label_text": "options.dev_education_environment.staging"
+        }
+      },
+      {
+        "education_environment_preprod@settings_common.radio_with_label": {
+          "$toggle_state_binding_name": "#education_environment_preprod",
+          "$radio_label_text": "options.dev_education_environment.preprod"
+        }
+      },
+      {
+        "education_environment_prod@settings_common.radio_with_label": {
+          "$toggle_state_binding_name": "#education_environment_prod",
+          "$radio_label_text": "options.dev_education_environment.prod"
+        }
+      },
+      {
+        "education_environment_local@settings_common.radio_with_label": {
+          "$toggle_state_binding_name": "#education_environment_local",
+          "$radio_label_text": "options.dev_education_environment.local"
+        }
+      }
+    ]
+  },
   "dev_sunsetting_tier_dropdown_content@settings_common.option_radio_dropdown_group": {
     "$radio_buttons": [
       {
         "sunsetting_tier1@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#sunsetting_tier1",
-          "$radio_label_text": "Tier 1 - Initial"
+          "$radio_label_text": "options.dev_sunsetting_tier.one"
         }
       },
       {
         "sunsetting_tier2@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#sunsetting_tier2",
-          "$radio_label_text": "Tier 2 - KitKat"
+          "$radio_label_text": "options.dev_sunsetting_tier.two"
         }
       },
       {
         "sunsetting_tier3@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#sunsetting_tier3",
-          "$radio_label_text": "Tier 3 - FireTV"
+          "$radio_label_text": "options.dev_sunsetting_tier.three"
         }
       },
       {
         "sunsetting_tier4@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#sunsetting_tier4",
-          "$radio_label_text": "Tier 4 - 1024MB"
+          "$radio_label_text": "options.dev_sunsetting_tier.four"
         }
       },
       {
         "sunsetting_tier5@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#sunsetting_tier5",
-          "$radio_label_text": "Tier 5 - iOS 12 & Nougat"
+          "$radio_label_text": "options.dev_sunsetting_tier.five"
         }
       },
       {
         "sunsetting_tier6@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#sunsetting_tier6",
-          "$radio_label_text": "Tier 6 - iOS 13, Android 8, VR devices"
+          "$radio_label_text": "options.dev_sunsetting_tier.six"
         }
       },
       {
         "sunsetting_not_pending@settings_common.radio_with_label": {
           "$toggle_state_binding_name": "#sunsetting_not_pending",
-          "$radio_label_text": "Not Pending"
+          "$radio_label_text": "options.dev_sunsetting_tier.not_pending"
         }
       }
     ]

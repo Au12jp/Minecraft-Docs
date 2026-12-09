@@ -1,5 +1,5 @@
 {
-  "format_version": "1.27.0",
+  "format_version": "1.26.10",
   "minecraft:entity": {
     "description": {
       "identifier": "minecraft:mooshroom",
@@ -32,11 +32,9 @@
         "minecraft:rideable": {
           "seat_count": 1,
           "family_types": ["baby_undead"],
-          "seats": [
-            {
-              "position": [0.0, 1.0, 0.0]
-            }
-          ]
+          "seats": {
+            "position": [0.0, 1.0, 0.0]
+          }
         },
         "minecraft:behavior.follow_parent": {
           "priority": 6,
@@ -56,11 +54,9 @@
         "minecraft:rideable": {
           "seat_count": 1,
           "family_types": ["baby_undead"],
-          "seats": [
-            {
-              "position": [0.0, 1.15, 0.0]
-            }
-          ]
+          "seats": {
+            "position": [0.0, 1.15, 0.0]
+          }
         },
         "minecraft:behavior.breed": {
           "priority": 3,
@@ -83,7 +79,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "bowl"
                     },
                     {
@@ -106,7 +102,7 @@
               },
               "use_item": true,
               "swing": true,
-              "play_sounds": ["milk_suspiciously"],
+              "play_sounds": "milk_suspiciously",
               "interact_text": "action.interact.moostew"
             },
             {
@@ -117,7 +113,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "allium"
                     },
                     {
@@ -144,7 +140,7 @@
               },
               "use_item": true,
               "swing": true,
-              "play_sounds": ["eat"],
+              "play_sounds": "eat",
               "particle_on_start": {
                 "particle_type": "smoke",
                 "particle_y_offset": 0.25,
@@ -160,7 +156,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "azure_bluet"
                     },
                     {
@@ -187,7 +183,7 @@
               },
               "use_item": true,
               "swing": true,
-              "play_sounds": ["eat"],
+              "play_sounds": "eat",
               "particle_on_start": {
                 "particle_type": "smoke",
                 "particle_y_offset": 0.25,
@@ -203,7 +199,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "blue_orchid"
                     },
                     {
@@ -230,7 +226,7 @@
               },
               "use_item": true,
               "swing": true,
-              "play_sounds": ["eat"],
+              "play_sounds": "eat",
               "particle_on_start": {
                 "particle_type": "smoke",
                 "particle_y_offset": 0.25,
@@ -246,7 +242,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "cornflower"
                     },
                     {
@@ -273,7 +269,7 @@
               },
               "use_item": true,
               "swing": true,
-              "play_sounds": ["eat"],
+              "play_sounds": "eat",
               "particle_on_start": {
                 "particle_type": "smoke",
                 "particle_y_offset": 0.25,
@@ -289,7 +285,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "dandelion"
                     },
                     {
@@ -316,7 +312,7 @@
               },
               "use_item": true,
               "swing": true,
-              "play_sounds": ["eat"],
+              "play_sounds": "eat",
               "particle_on_start": {
                 "particle_type": "smoke",
                 "particle_y_offset": 0.25,
@@ -332,7 +328,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "lily_of_the_valley"
                     },
                     {
@@ -359,7 +355,7 @@
               },
               "use_item": true,
               "swing": true,
-              "play_sounds": ["eat"],
+              "play_sounds": "eat",
               "particle_on_start": {
                 "particle_type": "smoke",
                 "particle_y_offset": 0.25,
@@ -375,7 +371,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "oxeye_daisy"
                     },
                     {
@@ -402,7 +398,7 @@
               },
               "use_item": true,
               "swing": true,
-              "play_sounds": ["eat"],
+              "play_sounds": "eat",
               "particle_on_start": {
                 "particle_type": "smoke",
                 "particle_y_offset": 0.25,
@@ -418,7 +414,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "poppy"
                     },
                     {
@@ -445,7 +441,7 @@
               },
               "use_item": true,
               "swing": true,
-              "play_sounds": ["eat"],
+              "play_sounds": "eat",
               "particle_on_start": {
                 "particle_type": "smoke",
                 "particle_y_offset": 0.25,
@@ -461,25 +457,25 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "red_tulip"
                     },
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "orange_tulip"
                     },
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "white_tulip"
                     },
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "pink_tulip"
                     }
                   ],
@@ -508,7 +504,7 @@
               },
               "use_item": true,
               "swing": true,
-              "play_sounds": ["eat"],
+              "play_sounds": "eat",
               "particle_on_start": {
                 "particle_type": "smoke",
                 "particle_y_offset": 0.25,
@@ -524,7 +520,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "wither_rose"
                     },
                     {
@@ -551,7 +547,7 @@
               },
               "use_item": true,
               "swing": true,
-              "play_sounds": ["eat"],
+              "play_sounds": "eat",
               "particle_on_start": {
                 "particle_type": "smoke",
                 "particle_y_offset": 0.25,
@@ -567,7 +563,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "torchflower"
                     },
                     {
@@ -594,7 +590,7 @@
               },
               "use_item": true,
               "swing": true,
-              "play_sounds": ["eat"],
+              "play_sounds": "eat",
               "particle_on_start": {
                 "particle_type": "smoke",
                 "particle_y_offset": 0.25,
@@ -610,7 +606,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "open_eyeblossom"
                     },
                     {
@@ -637,7 +633,7 @@
               },
               "use_item": true,
               "swing": true,
-              "play_sounds": ["eat"],
+              "play_sounds": "eat",
               "particle_on_start": {
                 "particle_type": "smoke",
                 "particle_y_offset": 0.25,
@@ -653,7 +649,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "closed_eyeblossom"
                     },
                     {
@@ -680,7 +676,7 @@
               },
               "use_item": true,
               "swing": true,
-              "play_sounds": ["eat"],
+              "play_sounds": "eat",
               "particle_on_start": {
                 "particle_type": "smoke",
                 "particle_y_offset": 0.25,
@@ -695,7 +691,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "shears"
                     },
                     {
@@ -717,7 +713,7 @@
               "use_item": false,
               "swing": true,
               "hurt_item": 1,
-              "play_sounds": ["shear"],
+              "play_sounds": "shear",
               "spawn_items": {
                 "table": "loot_tables/entities/mooshroom_shear.json"
               },
@@ -736,7 +732,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "shears"
                     },
                     {
@@ -758,7 +754,7 @@
               "use_item": false,
               "swing": true,
               "hurt_item": 1,
-              "play_sounds": ["shear"],
+              "play_sounds": "shear",
               "spawn_items": {
                 "table": "loot_tables/entities/brown_mooshroom_shear.json"
               },
@@ -777,7 +773,7 @@
                     {
                       "test": "has_equipment",
                       "subject": "other",
-                      "domain": "interaction_hand",
+                      "domain": "hand",
                       "value": "bucket:0"
                     },
                     {
@@ -790,8 +786,8 @@
               },
               "use_item": true,
               "swing": true,
-              "transform_to_item": "minecraft:milk_bucket",
-              "play_sounds": ["milk"],
+              "transform_to_item": "bucket:1",
+              "play_sounds": "milk",
               "interact_text": "action.interact.milk"
             }
           ]

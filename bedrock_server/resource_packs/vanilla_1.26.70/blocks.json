@@ -1,0 +1,159 @@
+{
+  "format_version": "1.21.40",
+  "ice_crystal": {
+    "sound": "ice_crystal"
+  },
+  "ice": {
+    "textures": "ice",
+    "sound": "ice"
+  },
+  "icicle": {
+    "sound": "icicle"
+  },
+  "brittle_ice": {
+    "textures": "brittle_ice",
+    "sound": "brittle_ice"
+  },
+  "jukebox": {
+    "textures": {
+      "up": "jukebox_top",
+      "down": "jukebox_bottom",
+      "side": "jukebox_side"
+    },
+    "sound": "wood"
+  },
+  "packed_ice_bricks": {
+    "sound": "packed_ice"
+  },
+  "nether_brick_double_slab": {
+    "sound": "nether_brick",
+    "textures": "nether_brick_slab"
+  },
+  "red_nether_brick_double_slab": {
+    "sound": "nether_brick",
+    "textures": "red_nether_brick_slab"
+  },
+  "packed_ice": {
+    "textures": "ice_packed",
+    "sound": "packed_ice"
+  },
+  "blue_ice": {
+    "textures": "blue_ice",
+    "sound": "blue_ice"
+  },
+  "frosted_ice": {
+    "textures": "frosted_ice",
+    "sound": "frosted_ice"
+  },
+  "packed_ice_brick_slab": {
+    "textures": "packed_ice_bricks",
+    "sound": "packed_ice"
+  },
+  "packed_ice_brick_double_slab": {
+    "textures": "packed_ice_bricks",
+    "sound": "packed_ice"
+  },
+  "packed_ice_brick_stairs": {
+    "textures": "packed_ice_bricks",
+    "sound": "packed_ice"
+  },
+  "chiseled_packed_ice": {
+    "sound": "packed_ice"
+  },
+  "packed_ice_brick_wall": {
+    "textures": "packed_ice_bricks",
+    "sound": "packed_ice"
+  },
+  "snow_bricks": {
+    "sound": "snow"
+  },
+  "snow_brick_slab": {
+    "textures": "snow_bricks",
+    "sound": "snow"
+  },
+  "snow_brick_double_slab": {
+    "textures": "snow_bricks",
+    "sound": "snow"
+  },
+  "snow_brick_stairs": {
+    "textures": "snow_bricks",
+    "sound": "snow"
+  },
+  "snow_brick_wall": {
+    "textures": "snow_bricks",
+    "sound": "snow"
+  },
+  "calcite_slab": {
+    "textures": "calcite",
+    "sound": "calcite"
+  },
+  "calcite_double_slab": {
+    "textures": "calcite",
+    "sound": "calcite"
+  },
+  "calcite_wall": {
+    "textures": "calcite",
+    "sound": "calcite"
+  },
+  "calcite_stairs": {
+    "textures": "calcite",
+    "sound": "calcite"
+  },
+  "calcite_pillar": {
+    "textures": {
+      "side": "calcite_pillar_side",
+      "up": "calcite_pillar_top",
+      "down": "calcite_pillar_top"
+    },
+    "sound": "calcite"
+  },
+  "polished_calcite_slab": {
+    "textures": {
+      "side": "polished_calcite_side",
+      "up": "polished_calcite",
+      "down": "polished_calcite"
+    },
+    "sound": "calcite"
+  },
+  "polished_calcite_double_slab": {
+    "textures": {
+      "side": "polished_calcite_side",
+      "up": "polished_calcite",
+      "down": "polished_calcite"
+    },
+    "sound": "calcite"
+  },
+  "polished_calcite_wall": {
+    "textures": "polished_calcite",
+    "sound": "calcite"
+  },
+  "polished_calcite_stairs": {
+    "textures": "polished_calcite",
+    "sound": "calcite"
+  },
+  "polished_calcite_brick_slab": {
+    "textures": "polished_calcite_bricks",
+    "sound": "calcite"
+  },
+  "polished_calcite_brick_double_slab": {
+    "textures": "polished_calcite_bricks",
+    "sound": "calcite"
+  },
+  "polished_calcite_brick_wall": {
+    "textures": "polished_calcite_bricks",
+    "sound": "calcite"
+  },
+  "polished_calcite_brick_stairs": {
+    "textures": "polished_calcite_bricks",
+    "sound": "calcite"
+  },
+  "polished_calcite": {
+    "sound": "calcite"
+  },
+  "polished_calcite_bricks": {
+    "sound": "calcite"
+  },
+  "chiseled_soulshale": {
+    "sound": "chiseled_soulshale"
+  }
+}

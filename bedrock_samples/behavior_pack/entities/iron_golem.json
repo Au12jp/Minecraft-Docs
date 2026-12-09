@@ -1,5 +1,5 @@
 {
-  "format_version": "1.27.0",
+  "format_version": "1.26.20",
   "minecraft:entity": {
     "description": {
       "identifier": "minecraft:iron_golem",
@@ -9,8 +9,8 @@
     "components": {
       "minecraft:attack": {
         "damage": {
-          "max": 21,
-          "min": 7
+          "range_max": 21,
+          "range_min": 7
         }
       },
       "minecraft:balloonable": {
@@ -195,7 +195,7 @@
                     "value": "player"
                   },
                   {
-                    "domain": "interaction_hand",
+                    "domain": "hand",
                     "subject": "other",
                     "test": "has_equipment",
                     "value": "iron_ingot"
@@ -206,7 +206,7 @@
                 ]
               }
             },
-            "play_sounds": ["irongolem.repair"],
+            "play_sounds": "irongolem.repair",
             "swing": false,
             "use_item": true
           }
