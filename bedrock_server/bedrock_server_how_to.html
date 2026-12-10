@@ -159,7 +159,14 @@
                 <td>IPv4, IPv6, or empty</td>
                 <td>(none)</td>
                 <td>Always</td>
-                <td>Must be set if the server is behind a NAT, firewall, or any other network configuration that requires port forwarding. Leave empty to advertise the host's own addresses.</td>
+                <td>Advertises a known public IP to game clients when the server is behind NAT or uses port forwarding. Prefer stun-server unless you have a specific public IP to advertise that will not change.</td>
+            </tr>
+            <tr>
+                <td>stun-server</td>
+                <td>STUN URI or empty</td>
+                <td><code>stun:relay.communication.microsoft.com:3478</code></td>
+                <td>Always</td>
+                <td>Optional STUN server for NetherNet game client connections. Helps game clients connect when the server is behind NAT, such as a home router, or uses port forwarding. Empty or missing disables STUN. See <i>STUN and Candidate Gathering</i> below.</td>
             </tr>
             <tr>
                 <td>enable-lan-visibility</td>
@@ -286,10 +293,17 @@
             </tr>
             <tr>
                 <td>compression-algorithm</td>
-                <td>zlib, snappy</td>
-                <td>zlib</td>
+                <td>zlib, snappy, zstd</td>
+                <td>zstd</td>
                 <td>Always</td>
-                <td>Determines the compression algorithm to use for networking.</td>
+                <td>Determines the compression algorithm to use for networking. zstd compresses best because each connection keeps one compression stream that later packets can refer back to.</td>
+            </tr>
+            <tr>
+                <td>compression-level</td>
+                <td>An integer in the range [1-9] for zlib or [1-22] for zstd</td>
+                <td>7</td>
+                <td>When compression-algorithm is zlib or zstd</td>
+                <td>Determines the compression level for networking. Higher levels make packets smaller but use more CPU. Leave empty to use the default.</td>
             </tr>
             <tr>
                 <td>server-authoritative-movement-strict</td>
@@ -438,16 +452,23 @@
     </p>
     <ul type="disc">
         <li>
-            <code>server-ip</code> &mdash; The local address for the HTTP/TCP signaling listener only.
+            <code>server-ip</code> - The local address for the HTTP/TCP signaling listener only.
             It does not restrict WebRTC UDP interfaces. Leave empty to bind signaling to all interfaces.
             When this setting is empty, the server prefers a dual-stack IPv6 socket so that one listener
             serves both IPv4 and IPv6 clients. It falls back to IPv4-only if dual-stack is unavailable.
         </li>
         <li>
-            <code>server-public-ip</code> &mdash; Required if the server is behind a NAT, firewall, or any other network configuration that requires port forwarding. Leave empty to advertise the host's own addresses.
+            <code>server-public-ip</code> - Advertises a known public IP to game clients when the
+            server is behind NAT or uses port forwarding. Prefer <code>stun-server</code> unless
+            you have a specific public IP to advertise that will not change.
         </li>
         <li>
-            <code>server-udp-ports</code> &mdash; Constrains the local UDP port range and optionally publishes
+            <code>stun-server</code> - Optional STUN server for NetherNet game client
+            connections. Helps game clients connect when the server is behind NAT, such as a home router,
+            or uses port forwarding. Empty or missing disables STUN. See <i>STUN and Candidate Gathering</i> below.
+        </li>
+        <li>
+            <code>server-udp-ports</code> - Constrains the local UDP port range and optionally publishes
             an external NAT/port-forwarding mapping for clients. See the
             <i>UDP Port Configuration</i> section below.
         </li>
@@ -458,8 +479,37 @@
         nginx, HAProxy, or a managed edge service) in front of <code>server-port</code> to terminate
         connections, enforce request and rate limits, and absorb abusive traffic before it ever reaches the
         server. Only the signaling traffic on <code>server-port</code> needs to be forwarded through the
-        proxy &mdash; the gameplay traffic flows directly between the client and the server over the
+        proxy; the gameplay traffic flows directly between the client and the server over the
         negotiated UDP connection.
+    </p>
+
+    <h3>STUN and Candidate Gathering</h3>
+    <p>
+        A STUN server helps game clients connect to your server when it is behind NAT, such as a home router,
+        or uses port forwarding. It discovers the public IP address and UDP port to advertise to game clients.
+        Prefer <code>stun-server</code> over setting <code>server-public-ip</code> manually unless you
+        have a specific public IP to advertise that will not change.
+    </p>
+    <p>
+        For servers bound directly to their public IP address and UDP port, or deployments with a fixed public IP
+        and configured port forwarding, we recommend disabling STUN. This avoids unnecessary DNS lookups and
+        STUN requests and can reduce connection setup time. Remove <code>stun-server</code> or leave its
+        value empty. If a public address must be advertised explicitly, set <code>server-public-ip</code>;
+        servers bound directly to their public address can leave that setting empty.
+    </p>
+    <p>
+        The supplied configuration sets
+        <code>stun-server=stun:relay.communication.microsoft.com:3478</code>.
+        You can use a different STUN server with <code>stun:host[:port]</code>, where the host is a hostname,
+        IPv4 address, or bracketed IPv6 address. An omitted port defaults to 3478.
+        For example, replace the placeholder hostname in <code>stun:stun.example.com:3478</code> with your
+        STUN server. An empty or missing setting disables STUN; the server does not substitute a default endpoint.
+    </p>
+    <p>
+        STUN discovers an address; it does not relay traffic, open firewall ports, create port-forwarding rules,
+        or make the HTTP/TCP signaling endpoint publicly reachable. It does not update
+        <code>server-public-ip</code>. Keep explicit public IP and UDP mappings when your deployment requires
+        known addresses or ports, and ensure the client can reach both signaling and the advertised UDP candidates.
     </p>
 
     <h3>UDP Port Configuration</h3>
@@ -523,17 +573,20 @@
     </table>
     <h4>Public address and port forwarding</h4>
     <p>
-        When the server is behind a NAT, firewall, or another network configuration that requires port forwarding,
-        set <code>server-public-ip</code> to the public IP address clients should use. Leave it empty to advertise
-        the host's own addresses when no such configuration is needed. Put the IP address in this separate setting,
-        not in <code>server-udp-ports</code>.
+        When the server is behind NAT, such as a home router, or uses port forwarding, prefer
+        <code>stun-server</code> to discover the public address for game clients.
+        Use <code>server-public-ip</code> instead when you have a specific public IP to advertise that
+        will not change. Put that IP address in <code>server-public-ip</code>, not in
+        <code>server-udp-ports</code>. Leave both settings empty to advertise only the host's own addresses.
     </p>
     <p>
-        The public IP also applies when <code>server-udp-ports</code> is omitted or contains only a port or range:
+        A manually configured <code>server-public-ip</code> also applies when <code>server-udp-ports</code>
+        is omitted or contains only a port or range:
         those ports keep the same public and local numbers. Explicit <code>public:local</code> mappings take
         precedence. Public candidates are added alongside the real local candidates, and only for compatible IP
         address families. IPv4-mapped IPv6 public addresses are normalized to IPv4.
     </p>
+    <p>For example, if the public IP is known and will not change:</p>
     <pre>
 server-public-ip=203.0.113.10
 server-udp-ports=29489:19489</pre>
